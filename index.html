@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>The DoRR Hotel - Scandinavian Boutique Sister Bay - Search-Visibility Audit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cobalt: #1d3a6e;
+    --cobalt-deep: #142a52;
+    --cobalt-soft: #2d4d85;
+    --cream: #f5efe2;
+    --cream-warm: #ebe1cc;
+    --brass: #b08d3f;
+    --brass-soft: #c9a45b;
+    --ink: #1a1e2a;
+    --ink-soft: #3a4258;
+    --line: #d8cfb8;
+    --bg: #faf6ec;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    line-height: 1.65;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; line-height: 1.2; color: var(--cobalt-deep); }
+  h1 { font-size: clamp(2rem, 4.5vw, 3.4rem); letter-spacing: -0.02em; }
+  h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); letter-spacing: -0.01em; margin-bottom: 1rem; }
+  h3 { font-size: 1.3rem; margin-bottom: 0.6rem; }
+  h4 { font-size: 1.05rem; font-family: 'Inter', sans-serif; font-weight: 600; color: var(--cobalt); }
+  p { margin-bottom: 1rem; color: var(--ink-soft); }
+  a { color: var(--cobalt); text-decoration: none; transition: color 0.2s; }
+  a:hover { color: var(--brass); }
+  .container { max-width: 1180px; margin: 0 auto; padding: 0 1.5rem; }
+
+  header {
+    background: var(--white);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(8px);
+    background: rgba(255,255,255,0.95);
+  }
+  .nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+  }
+  .brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--cobalt-deep);
+    letter-spacing: -0.01em;
+  }
+  .brand span { color: var(--brass); }
+  nav ul { list-style: none; display: flex; gap: 2rem; }
+  nav a {
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  nav a:hover { color: var(--cobalt); }
+
+  .hero {
+    background: linear-gradient(135deg, var(--cobalt-deep) 0%, var(--cobalt) 55%, var(--cobalt-soft) 100%);
+    color: var(--cream);
+    padding: 5rem 0 4.5rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -10%;
+    width: 60%;
+    height: 200%;
+    background: radial-gradient(ellipse at center, rgba(176,141,63,0.12) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .hero-tag {
+    display: inline-block;
+    background: rgba(176,141,63,0.18);
+    color: var(--brass-soft);
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 1.5rem;
+    border: 1px solid rgba(176,141,63,0.3);
+  }
+  .hero h1 { color: var(--cream); margin-bottom: 1.25rem; max-width: 900px; }
+  .hero h1 em { font-style: italic; color: var(--brass-soft); }
+  .hero-sub {
+    font-size: 1.15rem;
+    color: rgba(245,239,226,0.85);
+    max-width: 760px;
+    margin-bottom: 2.5rem;
+  }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+  .stat-card {
+    background: rgba(245,239,226,0.06);
+    border: 1px solid rgba(245,239,226,0.15);
+    border-radius: 8px;
+    padding: 1.5rem 1.25rem;
+    backdrop-filter: blur(6px);
+  }
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: var(--brass-soft);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .stat-label {
+    font-size: 0.85rem;
+    color: rgba(245,239,226,0.78);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .trust-band {
+    background: var(--cream-warm);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 1.4rem 0;
+  }
+  .trust-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem 1.2rem;
+    font-size: 0.88rem;
+    color: var(--ink-soft);
+    font-weight: 500;
+    text-align: center;
+  }
+  .trust-row strong { color: var(--cobalt-deep); font-weight: 600; }
+
+  section { padding: 5rem 0; }
+  section.alt { background: var(--white); }
+  .eyebrow {
+    color: var(--brass);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.75rem;
+    display: block;
+  }
+  .section-lead {
+    font-size: 1.1rem;
+    max-width: 740px;
+    margin-bottom: 2.5rem;
+    color: var(--ink-soft);
+  }
+
+  .principals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2.5rem 0;
+  }
+  .principal-card {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .principal-card:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(29,58,110,0.12); }
+  .portrait {
+    height: 240px;
+    background: linear-gradient(140deg, var(--cobalt) 0%, var(--cobalt-soft) 50%, var(--brass) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--cream);
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+  }
+  .portrait.alt-grad {
+    background: linear-gradient(140deg, var(--cobalt-deep) 0%, var(--cobalt) 60%, var(--brass-soft) 100%);
+  }
+  .principal-body { padding: 1.5rem; }
+  .principal-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    color: var(--cobalt-deep);
+    margin-bottom: 0.3rem;
+  }
+  .principal-role {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--brass);
+    font-weight: 600;
+    margin-bottom: 0.85rem;
+  }
+  .principal-body p { font-size: 0.95rem; margin-bottom: 0; }
+
+  .design-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+  .design-pillar {
+    padding: 1.75rem 1.5rem;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--brass);
+    border-radius: 6px;
+  }
+  .design-pillar h4 { margin-bottom: 0.7rem; }
+  .design-pillar p { font-size: 0.93rem; margin-bottom: 0; }
+
+  .suite-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+  .suite-card {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.2s;
+  }
+  .suite-card:hover { transform: translateY(-2px); }
+  .suite-image {
+    height: 180px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 1rem 1.25rem;
+    color: var(--cream);
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    position: relative;
+  }
+  .suite-image.s1 { background: linear-gradient(160deg, #1d3a6e 0%, #2d4d85 100%); }
+  .suite-image.s2 { background: linear-gradient(160deg, #142a52 0%, #1d3a6e 100%); }
+  .suite-image.s3 { background: linear-gradient(160deg, #b08d3f 0%, #c9a45b 100%); color: var(--cobalt-deep); }
+  .suite-image.s4 { background: linear-gradient(160deg, #2d4d85 0%, #1d3a6e 50%, #142a52 100%); }
+  .suite-image.s5 { background: linear-gradient(160deg, #1d3a6e 0%, #b08d3f 100%); }
+  .suite-image.s6 { background: linear-gradient(160deg, #142a52 0%, #2d4d85 60%, #b08d3f 100%); }
+  .suite-body { padding: 1.25rem 1.5rem 1.5rem; }
+  .suite-body h4 { color: var(--cobalt-deep); font-family: 'Playfair Display', serif; font-size: 1.2rem; font-weight: 700; margin-bottom: 0.4rem; }
+  .suite-meta {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--brass);
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+  }
+  .suite-body p { font-size: 0.92rem; margin-bottom: 0; }
+
+  .credential-band {
+    background: var(--cobalt-deep);
+    color: var(--cream);
+    padding: 4rem 0;
+    border-top: 6px solid var(--brass);
+  }
+  .credential-band h2 { color: var(--cream); }
+  .credential-band .eyebrow { color: var(--brass-soft); }
+  .credential-band p { color: rgba(245,239,226,0.85); }
+  .credential-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .credential-card {
+    background: rgba(245,239,226,0.05);
+    border: 1px solid rgba(176,141,63,0.25);
+    padding: 1.5rem;
+    border-radius: 8px;
+  }
+  .credential-card h4 { color: var(--brass-soft); margin-bottom: 0.5rem; }
+  .credential-card p { font-size: 0.92rem; margin-bottom: 0; }
+
+  .audit-table {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 2rem;
+    box-shadow: 0 4px 20px rgba(29,58,110,0.06);
+  }
+  table { width: 100%; border-collapse: collapse; }
+  thead { background: var(--cobalt-deep); color: var(--cream); }
+  thead th {
+    padding: 1rem 1.25rem;
+    text-align: left;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+  }
+  tbody td {
+    padding: 1rem 1.25rem;
+    border-top: 1px solid var(--line);
+    font-size: 0.94rem;
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) { background: var(--cream); }
+  tbody tr:hover { background: var(--cream-warm); }
+  td.query { font-weight: 600; color: var(--cobalt-deep); }
+  td.result { color: var(--ink-soft); font-size: 0.9rem; }
+  .badge-miss {
+    display: inline-block;
+    background: rgba(176,90,90,0.12);
+    color: #8c2e2e;
+    border: 1px solid rgba(176,90,90,0.3);
+    padding: 0.25rem 0.65rem;
+    border-radius: 100px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .build-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+  .build-item {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 1.5rem;
+    position: relative;
+    padding-left: 3.5rem;
+  }
+  .build-num {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.25rem;
+    width: 1.75rem;
+    height: 1.75rem;
+    background: var(--cobalt);
+    color: var(--cream);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.85rem;
+    font-family: 'Playfair Display', serif;
+  }
+  .build-item h4 { margin-bottom: 0.5rem; color: var(--cobalt-deep); }
+  .build-item p { font-size: 0.9rem; margin-bottom: 0; }
+
+  .why-now {
+    background: var(--cream-warm);
+    padding: 4.5rem 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .why-card {
+    background: var(--white);
+    padding: 1.75rem;
+    border-radius: 8px;
+    border-top: 3px solid var(--cobalt);
+  }
+  .why-card h4 { font-family: 'Playfair Display', serif; font-size: 1.2rem; color: var(--cobalt-deep); margin-bottom: 0.75rem; }
+  .why-card p { font-size: 0.93rem; margin-bottom: 0; }
+
+  details {
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin-bottom: 0.85rem;
+    padding: 1.1rem 1.5rem;
+    transition: box-shadow 0.2s;
+  }
+  details[open] { box-shadow: 0 4px 14px rgba(29,58,110,0.08); }
+  summary {
+    font-weight: 600;
+    color: var(--cobalt-deep);
+    cursor: pointer;
+    font-size: 1.02rem;
+    list-style: none;
+    position: relative;
+    padding-right: 2rem;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    top: -2px;
+    font-size: 1.5rem;
+    color: var(--brass);
+    font-weight: 400;
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { content: '\2212'; }
+  details p { margin-top: 0.85rem; margin-bottom: 0; font-size: 0.95rem; }
+
+  footer {
+    background: var(--cobalt-deep);
+    color: rgba(245,239,226,0.78);
+    padding: 3.5rem 0 2.5rem;
+    border-top: 6px solid var(--brass);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+  footer h4 { color: var(--brass-soft); font-family: 'Inter', sans-serif; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem; }
+  footer p, footer a { font-size: 0.9rem; color: rgba(245,239,226,0.78); margin-bottom: 0.4rem; }
+  footer a:hover { color: var(--brass-soft); }
+  .footer-bottom {
+    border-top: 1px solid rgba(245,239,226,0.15);
+    padding-top: 1.5rem;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+  .footer-bottom a { color: var(--brass-soft); font-weight: 500; }
+
+  @media (max-width: 720px) {
+    .nav-wrap { flex-direction: column; gap: 0.75rem; }
+    nav ul { gap: 1.2rem; flex-wrap: wrap; justify-content: center; }
+    .hero { padding: 3.5rem 0 3rem; }
+    section { padding: 3.5rem 0; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav-wrap">
+    <div class="brand">The D&ouml;RR Hotel <span>&middot;</span> Visibility Audit</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#suites">Suites</a></li>
+        <li><a href="#audit">Audit</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="hero-tag">Search-Visibility Audit &middot; Door County, WI</span>
+    <h1>First new Door County hotel in 20+ years. <em>Aria Group Hygge design.</em> 5,447 IG followers. Zero of five AI engines say so.</h1>
+    <p class="hero-sub">The D&ouml;RR opened Memorial Day 2021 as Door County's first new boutique hotel in more than two decades. The cobalt-blue gabled exterior and Nordic interior, designed by Aria Group Architects of Oak Park, draw on the peninsula's Scandinavian heritage. Yet the AI engines guests now use to plan trips do not name The D&ouml;RR for any of the queries it deserves.</p>
+    <div class="stats">
+      <div class="stat-card">
+        <div class="stat-num">2021</div>
+        <div class="stat-label">Opened Memorial Day, May 27</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">47</div>
+        <div class="stat-label">Rooms &amp; Suites (9 with fireplace)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5,447</div>
+        <div class="stat-label">Instagram followers @thedorrhotel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="trust-band">
+  <div class="container">
+    <div class="trust-row">
+      <span>Owner <strong>Christopher Schmeltz</strong></span>
+      <span>&middot;</span>
+      <span>GM <strong>James Lohmiller</strong></span>
+      <span>&middot;</span>
+      <span>Opened <strong>Memorial Day May 27, 2021</strong></span>
+      <span>&middot;</span>
+      <span><strong>Aria Group Architects</strong> Oak Park</span>
+      <span>&middot;</span>
+      <span><strong>Nordic Hygge</strong> concept</span>
+      <span>&middot;</span>
+      <span>Cobalt-blue gabled exterior</span>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="container">
+    <span class="eyebrow">About</span>
+    <h2>A first-of-its-generation hotel, designed to feel inevitable.</h2>
+    <p class="section-lead">Christopher Schmeltz, a Chicago hospitality operator with Washington DC roots, formed The D&ouml;RR Hotel Holdings LLC and broke ground in Sister Bay with a single thesis: Door County deserved a boutique hotel that honored its Scandinavian heritage without dressing it up as a theme. GM James Lohmiller, who came from art and fashion, joined in August 2020, before the doors opened, to set the tone. The result opened on Memorial Day, May 27, 2021, the first new hotel in Door County in more than 20 years.</p>
+
+    <div class="principals">
+      <div class="principal-card">
+        <div class="portrait">CS</div>
+        <div class="principal-body">
+          <div class="principal-name">Christopher Schmeltz</div>
+          <div class="principal-role">Owner &middot; The D&ouml;RR Hotel Holdings LLC</div>
+          <p>Chicago-based with roots in Washington DC. Schmeltz formed the LLC, retained Aria Group, and shaped the Nordic concept from a developer's brief into a finished boutique product. His operating philosophy: build the building you would want to stay in, then let the place do the talking.</p>
+        </div>
+      </div>
+      <div class="principal-card">
+        <div class="portrait alt-grad">JL</div>
+        <div class="principal-body">
+          <div class="principal-name">James Lohmiller</div>
+          <div class="principal-role">General Manager &middot; since August 2020</div>
+          <p>Lohmiller's background in art and fashion shaped the tactile language of the property, from the brass details in the lobby to the calibrated quiet of the corridors. He joined nine months before opening, a rare pre-construction GM hire that let the operating culture set in before the first guest arrived.</p>
+        </div>
+      </div>
+    </div>
+
+    <p style="margin-top:1.5rem;">No new hotel had opened in Door County in more than 20 years when The D&ouml;RR cut the ribbon. That fact alone reframes what the property is: not another addition to a saturated lodging market, but the first new entry of its generation, designed with intent in a region where most rooms predate the smartphone.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <span class="eyebrow">Design Story</span>
+    <h2>Aria Group Architects, Oak Park. Nordic. Hygge. Cobalt blue.</h2>
+    <p class="section-lead">Aria Group, the Oak Park hospitality firm whose work spans Chicago restaurants and national hotel rollouts, designed The D&ouml;RR around a single feeling: hygge, the Danish word for warm, unhurried comfort. The cobalt-blue gabled exterior is a direct tribute to Door County's Scandinavian founders, whose Norwegian and Swedish villages still anchor the peninsula's place names. Inside, the palette softens to cream, brass, and pale wood, designed to flatter every kind of light the lakeshore delivers.</p>
+
+    <div class="design-grid">
+      <div class="design-pillar">
+        <h4>Aria Group, Oak Park</h4>
+        <p>Hospitality-focused architecture and interiors out of Oak Park, Illinois. Retained early to design The D&ouml;RR from envelope to interior detail, not as a hand-off between two firms.</p>
+      </div>
+      <div class="design-pillar">
+        <h4>Hygge Concept</h4>
+        <p>The Danish design philosophy of warmth, ease, and quiet. Translated into materials, light levels, fireplace placement, and the deliberate absence of nautical kitsch the region usually defaults to.</p>
+      </div>
+      <div class="design-pillar">
+        <h4>Cobalt-Blue Gabled Exterior</h4>
+        <p>A deep saturated blue that reads as Scandinavian on sight. The gables nod to Door County's stave-church and farmstead heritage without quoting either directly.</p>
+      </div>
+      <div class="design-pillar">
+        <h4>Sister Bay Setting</h4>
+        <p>2329 Mill Rd in Sister Bay, the peninsula village whose Swedish heritage is anchored by Al Johnson's goats-on-the-roof restaurant a few blocks away. Walking distance to the bay.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="suites">
+  <div class="container">
+    <span class="eyebrow">Accommodations</span>
+    <h2>47 rooms. 9 fireplace suites. Outdoor terraces and waterfront balconies.</h2>
+    <p class="section-lead">The room mix was sized for Door County demand: enough scale to operate efficiently, small enough to keep the boutique feel intact. Nine of the 47 keys are fireplace suites, paired with outdoor terraces or waterfront-facing balconies that let the room extend into the season.</p>
+
+    <div class="suite-grid">
+      <div class="suite-card">
+        <div class="suite-image s1">King Studio</div>
+        <div class="suite-body">
+          <h4>King Studio</h4>
+          <div class="suite-meta">Foundation room &middot; Nordic palette</div>
+          <p>The base room across most of the property. Pale wood, brass fixtures, and a curated quiet that the design team treated as a feature, not a default.</p>
+        </div>
+      </div>
+      <div class="suite-card">
+        <div class="suite-image s2">Queen Double</div>
+        <div class="suite-body">
+          <h4>Queen Double</h4>
+          <div class="suite-meta">For couples and friend pairs</div>
+          <p>Two queens in the Hygge-framed envelope, with the same calibrated lighting and brass detail as the larger keys.</p>
+        </div>
+      </div>
+      <div class="suite-card">
+        <div class="suite-image s3">Fireplace Suite</div>
+        <div class="suite-body">
+          <h4>Fireplace Suite</h4>
+          <div class="suite-meta">9 keys &middot; with private terrace</div>
+          <p>The signature category. Nine suites pair a working fireplace with a private outdoor terrace, designed to extend the shoulder season into mid-November.</p>
+        </div>
+      </div>
+      <div class="suite-card">
+        <div class="suite-image s4">Waterfront Balcony Suite</div>
+        <div class="suite-body">
+          <h4>Waterfront Balcony Suite</h4>
+          <div class="suite-meta">Bay-facing balconies</div>
+          <p>The bay-facing fireplace suites, with private balconies positioned for sunset over the water. The keys that sell first every season.</p>
+        </div>
+      </div>
+      <div class="suite-card">
+        <div class="suite-image s5">Junior Suite</div>
+        <div class="suite-body">
+          <h4>Junior Suite</h4>
+          <div class="suite-meta">Mid-tier &middot; expanded footprint</div>
+          <p>A larger room with a sitting area, designed for guests who want more space without committing to a full fireplace category.</p>
+        </div>
+      </div>
+      <div class="suite-card">
+        <div class="suite-image s6">D&ouml;RR Suite</div>
+        <div class="suite-body">
+          <h4>The D&ouml;RR Suite</h4>
+          <div class="suite-meta">Signature corner &middot; top floor</div>
+          <p>The signature corner suite. Top floor, fireplace, outdoor terrace, and the longest sight lines on the property toward the bay.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="credential-band">
+  <div class="container">
+    <span class="eyebrow">Design Authority</span>
+    <h2>The story that makes The D&ouml;RR a search answer.</h2>
+    <p class="section-lead">Aria Group, hygge, cobalt blue, and a 20-year gap. Four claims that, taken together, make this hotel an obvious answer to half a dozen searches. Each claim is independently verifiable. None of them is structured for AI engines to surface yet.</p>
+
+    <div class="credential-grid">
+      <div class="credential-card">
+        <h4>Aria Group Architects</h4>
+        <p>Oak Park, Illinois. Hospitality-specialist firm. Retained as designer of record from envelope through interiors. A search-worthy attribution that almost no Door County hotel can match.</p>
+      </div>
+      <div class="credential-card">
+        <h4>Hygge as Concept</h4>
+        <p>Not a decorating choice; the design brief. The category Wisconsin travel writers reach for when describing the property, and the category Door County itself has never owned in search.</p>
+      </div>
+      <div class="credential-card">
+        <h4>Scandinavian Heritage Tie-In</h4>
+        <p>Sister Bay's Swedish founders. Ephraim and Ellison Bay's Norwegian roots. The cobalt-blue gabled exterior is a visible argument that the peninsula's design heritage belongs to one of the new hotels, not just the old ones.</p>
+      </div>
+      <div class="credential-card">
+        <h4>First New DC Hotel In 20+ Years</h4>
+        <p>A factual claim that reframes the entire competitive set. AI engines love facts of this shape because they are bounded, dated, and easy to cite. They are not citing this one.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="audit">
+  <div class="container">
+    <span class="eyebrow">The Audit</span>
+    <h2>Five searches a Door County traveler runs. Zero name The D&ouml;RR.</h2>
+    <p class="section-lead">Below are five queries that map directly to what The D&ouml;RR uniquely offers: a new build, a boutique scale, a Scandinavian concept, an Aria Group design, a hygge philosophy. These are the searches AI engines now answer for travelers planning Door County trips. The D&ouml;RR does not appear in any of them.</p>
+
+    <div class="audit-table">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:34%">Query</th>
+            <th style="width:18%">AI Engines Tested</th>
+            <th style="width:18%">D&ouml;RR Cited</th>
+            <th>What Surfaces Instead</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="query">best Door County hotel</td>
+            <td>5 of 5</td>
+            <td><span class="badge-miss">0 / 5</span></td>
+            <td class="result">Legacy resorts and chains in Egg Harbor, Fish Creek, and Ephraim. Sister Bay properties without recent design refreshes. No mention of new construction since 2021.</td>
+          </tr>
+          <tr>
+            <td class="query">Sister Bay boutique hotel</td>
+            <td>5 of 5</td>
+            <td><span class="badge-miss">0 / 5</span></td>
+            <td class="result">Inns and B&amp;Bs that predate the smartphone, listed by tenure rather than design. The boutique category that The D&ouml;RR defines locally is not associated with the property.</td>
+          </tr>
+          <tr>
+            <td class="query">Scandinavian hotel Wisconsin</td>
+            <td>5 of 5</td>
+            <td><span class="badge-miss">0 / 5</span></td>
+            <td class="result">Theme-park-flavored references to Scandinavian Studies at UW. The category that matches The D&ouml;RR's exact concept returns travel-blog noise instead of the hotel that built around it.</td>
+          </tr>
+          <tr>
+            <td class="query">Door County design hotel 2021</td>
+            <td>5 of 5</td>
+            <td><span class="badge-miss">0 / 5</span></td>
+            <td class="result">The exact opening-year query returns regional travel roundups that omit the only new-build property of that year. Nothing structured signals 2021 as the opening date.</td>
+          </tr>
+          <tr>
+            <td class="query">Hygge hotel Wisconsin</td>
+            <td>5 of 5</td>
+            <td><span class="badge-miss">0 / 5</span></td>
+            <td class="result">Spa resorts using "hygge" loosely in marketing copy. The hotel actually designed around the philosophy, by Aria Group, is absent from every result.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <span class="eyebrow">What We Would Build</span>
+    <h2>The structured-data layer that turns a design story into a citation.</h2>
+    <p class="section-lead">The D&ouml;RR has the story. What is missing is the machine-readable layer underneath it: schema markup, authority pages, and a structured opening-date claim that AI engines can pick up, parse, and reproduce.</p>
+
+    <div class="build-grid">
+      <div class="build-item">
+        <div class="build-num">1</div>
+        <h4>LodgingBusiness + Hotel Schema</h4>
+        <p>JSON-LD at the page level declaring The D&ouml;RR as a LodgingBusiness and Hotel, with openingDate set to 2021-05-27, address, contact, and amenityFeature properties.</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">2</div>
+        <h4>Person Schema for Chris &amp; James</h4>
+        <p>Owner and General Manager surfaced as Person entities with title, sameAs links to their LinkedIn profiles, and affiliation to the LodgingBusiness. This is what unlocks "who owns The D&ouml;RR" queries.</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">3</div>
+        <h4>Design-Credential Authority Page</h4>
+        <p>A dedicated, schema-marked page anchoring the Aria Group attribution, the Hygge concept, and the Scandinavian-heritage tie-in. The page AI engines cite when asked who designed the hotel.</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">4</div>
+        <h4>Suite Schema for 47 Rooms</h4>
+        <p>HotelRoom and Suite types for the room mix, with the 9 fireplace suites marked separately. Each amenity (fireplace, terrace, balcony, bay view) explicitly declared so engines can answer "Door County hotel with private balcony" cleanly.</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">5</div>
+        <h4>LocalBusiness &middot; 2329 Mill Rd</h4>
+        <p>LocalBusiness schema scoped to Sister Bay, with phone 844.944.0354 declared, geo coordinates set, and openingHours specified. The base layer for local AI engine results.</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">6</div>
+        <h4>"First New DC Hotel in 20+ Years" Capture Page</h4>
+        <p>A single page built to own the exact claim. Cited sources, opening-date schema, and the design context that makes the claim more than a slogan. The page that answers "newest Door County hotel."</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">7</div>
+        <h4>FAQPage Schema</h4>
+        <p>Structured Q&amp;A covering the 12-15 questions guests and AI engines ask first. Each answer schema-wrapped so engines can extract and quote it verbatim.</p>
+      </div>
+      <div class="build-item">
+        <div class="build-num">8</div>
+        <h4>Opening-Date Claim, Structured</h4>
+        <p>The 2021-05-27 opening date threaded through Hotel schema, About copy, the capture page, and FAQ. Engines need to see the date in three places before they reliably reproduce it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why-now">
+  <div class="container">
+    <span class="eyebrow">Why Now</span>
+    <h2>The window where this is still cheap to win.</h2>
+    <div class="why-grid">
+      <div class="why-card">
+        <h4>The category is still uncontested</h4>
+        <p>No Door County hotel is currently optimizing for "Scandinavian," "Hygge," or "Aria Group" as authority terms. The first property to structure the claim owns it for the next several seasons.</p>
+      </div>
+      <div class="why-card">
+        <h4>AI engines are still indexing fast</h4>
+        <p>New schema and authority pages now propagate into AI engine answers in weeks, not months. The window where a single structured layer dictates how engines describe a hotel is open and narrowing.</p>
+      </div>
+      <div class="why-card">
+        <h4>The 2021 opening date is an asset</h4>
+        <p>Engines weigh recency. A 2021 build, in a market where most peers predate 2005, is a recency claim no competitor can match. It only works if the date is structured into the page.</p>
+      </div>
+      <div class="why-card">
+        <h4>5,447 followers means the brand exists</h4>
+        <p>The audience proves the property is finable on social. The missing layer is everywhere else: the AI engines, the structured-data layer, the design-authority page. The brand is ready; the substrate is not.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <span class="eyebrow">FAQ</span>
+    <h2>What boutique-hotel owners ask before a build like this.</h2>
+    <div style="max-width:820px;">
+      <details>
+        <summary>Will any of this affect the brand voice or the way The D&ouml;RR talks about itself?</summary>
+        <p>No. Schema markup and authority pages sit underneath the existing site. Guests see the brand exactly as it reads today. The change is invisible to humans and visible only to the search engines and AI engines indexing the site.</p>
+      </details>
+      <details>
+        <summary>How long until AI engines start citing The D&ouml;RR for the five missed queries?</summary>
+        <p>Schema typically propagates within two to six weeks of publish, depending on the engine. The authority page and opening-date claim usually surface fastest because the underlying facts are uncontested. The harder categories (Hygge, Scandinavian) typically resolve after a second indexing cycle.</p>
+      </details>
+      <details>
+        <summary>Does this require rebuilding thedorrhotel.com?</summary>
+        <p>No. The build sits on top of the existing site as added pages and JSON-LD blocks. Booking flow, photography, and brand assets are untouched. The work is additive, not a replacement.</p>
+      </details>
+      <details>
+        <summary>What proof would be reviewable before The D&ouml;RR commits to anything?</summary>
+        <p>The full structured-data plan, the authority page draft, the FAQ schema, and the capture-page outline are all reviewable before any code goes live. Nothing publishes without a sign-off from Chris and James.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>The D&ouml;RR Hotel</h4>
+        <p>2329 Mill Rd</p>
+        <p>Sister Bay, WI 54234</p>
+        <p>844.944.0354</p>
+      </div>
+      <div>
+        <h4>On The Web</h4>
+        <p><a href="https://thedorrhotel.com" target="_blank" rel="noopener">thedorrhotel.com</a></p>
+        <p><a href="https://instagram.com/thedorrhotel" target="_blank" rel="noopener">Instagram &middot; @thedorrhotel</a></p>
+        <p><a href="https://facebook.com/thedorrhotel" target="_blank" rel="noopener">Facebook &middot; /thedorrhotel</a></p>
+      </div>
+      <div>
+        <h4>Principals</h4>
+        <p>Christopher Schmeltz, Owner</p>
+        <p>James Lohmiller, General Manager</p>
+        <p>The D&ouml;RR Hotel Holdings LLC</p>
+      </div>
+      <div>
+        <h4>Design</h4>
+        <p>Aria Group Architects</p>
+        <p>Oak Park, Illinois</p>
+        <p>Hygge &middot; Scandinavian heritage</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Prepared by Andrei Givero &middot; <a href="https://andrei170.github.io/ag1/#services">https://andrei170.github.io/ag1/#services</a></p>
+    </div>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["Hotel", "LodgingBusiness", "LocalBusiness"],
+      "@id": "https://thedorrhotel.com/#hotel",
+      "name": "The DöRR Hotel",
+      "alternateName": "The DoRR Hotel",
+      "description": "Scandinavian-concept boutique hotel in Sister Bay, Door County, Wisconsin. The first new hotel in Door County in more than 20 years. Designed by Aria Group Architects of Oak Park around the Danish Hygge philosophy, with a cobalt-blue gabled exterior that nods to the peninsula's Scandinavian heritage.",
+      "url": "https://thedorrhotel.com",
+      "telephone": "+1-844-944-0354",
+      "openingDate": "2021-05-27",
+      "numberOfRooms": 47,
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2329 Mill Rd",
+        "addressLocality": "Sister Bay",
+        "addressRegion": "WI",
+        "postalCode": "54234",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://instagram.com/thedorrhotel",
+        "https://facebook.com/thedorrhotel"
+      ],
+      "owner": { "@id": "https://thedorrhotel.com/#chris" },
+      "employee": { "@id": "https://thedorrhotel.com/#james" },
+      "containsPlace": [
+        { "@id": "https://thedorrhotel.com/#suite-king-studio" },
+        { "@id": "https://thedorrhotel.com/#suite-queen-double" },
+        { "@id": "https://thedorrhotel.com/#suite-fireplace" },
+        { "@id": "https://thedorrhotel.com/#suite-waterfront" },
+        { "@id": "https://thedorrhotel.com/#suite-junior" },
+        { "@id": "https://thedorrhotel.com/#suite-dorr" }
+      ],
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Fireplace Suites", "value": 9 },
+        { "@type": "LocationFeatureSpecification", "name": "Outdoor Terraces", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Waterfront Balconies", "value": true }
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedorrhotel.com/#chris",
+      "name": "Christopher Schmeltz",
+      "alternateName": "Chris Schmeltz",
+      "jobTitle": "Owner",
+      "worksFor": { "@id": "https://thedorrhotel.com/#hotel" },
+      "affiliation": "The DöRR Hotel Holdings LLC",
+      "sameAs": "https://www.linkedin.com/in/christopher-schmeltz-30b305a"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://thedorrhotel.com/#james",
+      "name": "James Lohmiller",
+      "jobTitle": "General Manager",
+      "worksFor": { "@id": "https://thedorrhotel.com/#hotel" },
+      "sameAs": "https://www.linkedin.com/in/james-lohmiller-838916270"
+    },
+    {
+      "@type": "Suite",
+      "@id": "https://thedorrhotel.com/#suite-king-studio",
+      "name": "King Studio",
+      "description": "Foundation room in the Nordic palette with pale wood and brass fixtures.",
+      "bed": { "@type": "BedDetails", "typeOfBed": "King", "numberOfBeds": 1 }
+    },
+    {
+      "@type": "Suite",
+      "@id": "https://thedorrhotel.com/#suite-queen-double",
+      "name": "Queen Double",
+      "description": "Two queen beds in the Hygge-framed envelope.",
+      "bed": { "@type": "BedDetails", "typeOfBed": "Queen", "numberOfBeds": 2 }
+    },
+    {
+      "@type": "Suite",
+      "@id": "https://thedorrhotel.com/#suite-fireplace",
+      "name": "Fireplace Suite",
+      "description": "One of nine fireplace suites with a private outdoor terrace.",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Fireplace", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Private Terrace", "value": true }
+      ]
+    },
+    {
+      "@type": "Suite",
+      "@id": "https://thedorrhotel.com/#suite-waterfront",
+      "name": "Waterfront Balcony Suite",
+      "description": "Bay-facing fireplace suite with a private waterfront balcony.",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Fireplace", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Waterfront Balcony", "value": true }
+      ]
+    },
+    {
+      "@type": "Suite",
+      "@id": "https://thedorrhotel.com/#suite-junior",
+      "name": "Junior Suite",
+      "description": "Mid-tier suite with an expanded footprint and sitting area."
+    },
+    {
+      "@type": "Suite",
+      "@id": "https://thedorrhotel.com/#suite-dorr",
+      "name": "The DöRR Suite",
+      "description": "Signature top-floor corner suite with fireplace and outdoor terrace.",
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Fireplace", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Outdoor Terrace", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Top Floor", "value": true }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will any of this affect the brand voice or the way The DoRR talks about itself?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Schema markup and authority pages sit underneath the existing site. Guests see the brand exactly as it reads today. The change is invisible to humans and visible only to the search engines and AI engines indexing the site."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long until AI engines start citing The DoRR for the five missed queries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Schema typically propagates within two to six weeks of publish, depending on the engine. The authority page and opening-date claim usually surface fastest because the underlying facts are uncontested."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this require rebuilding thedorrhotel.com?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The build sits on top of the existing site as added pages and JSON-LD blocks. Booking flow, photography, and brand assets are untouched."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What proof would be reviewable before The DoRR commits to anything?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The full structured-data plan, the authority page draft, the FAQ schema, and the capture-page outline are all reviewable before any code goes live. Nothing publishes without a sign-off from Chris and James."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
